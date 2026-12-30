@@ -63,7 +63,7 @@ The action sets one output, `path`: where the picture was saved.
 
 ## Track the rest of your life
 
-This is a companion to [Dotted Days](https://green-mushroom-0d2013300.5.azurestaticapps.net), a private notebook for what you did today, what was special about it, and any habit you choose. No account needed.
+This is a companion to [Dotted Days](https://dotted-days.github.io), a private notebook for what you did today, what was special about it, and any habit you choose. No account needed.
 
 ## Licence
 
