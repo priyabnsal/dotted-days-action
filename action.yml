@@ -1,0 +1,28 @@
+name: Dotted Days notebook
+description: Your month on GitHub as a handwritten notebook page, with a cross for every day you made something.
+author: Priya Bansal
+branding:
+  icon: book-open
+  color: yellow
+inputs:
+  username:
+    description: Whose month to draw. Defaults to the owner of the repository.
+    default: ${{ github.repository_owner }}
+  month:
+    description: "`current`, `previous`, or a month such as `2026-12`."
+    default: current
+  timezone:
+    description: Your time zone, such as `Asia/Kolkata`, so late-night work lands on the right day.
+    default: UTC
+  path:
+    description: Where to save the picture, inside the repository.
+    default: dotted-days.svg
+  token:
+    description: Used only to read public contribution data from GitHub.
+    default: ${{ github.token }}
+outputs:
+  path:
+    description: Where the picture was saved.
+runs:
+  using: node24
+  main: index.mjs
